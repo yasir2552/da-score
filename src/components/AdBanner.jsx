@@ -1,7 +1,7 @@
 import React, { useEffect } from 'react';
 
 export default function AdBanner({ slotId = null, format = 'auto', responsive = 'true' }) {
-  const adsenseId = import.meta.env.VITE_ADSENSE_ID || import.meta.env.NEXT_PUBLIC_ADSENSE_ID;
+  const adsenseId = import.meta.env.VITE_ADSENSE_ID || import.meta.env.NEXT_PUBLIC_ADSENSE_ID || 'ca-pub-7446868750162868';
 
   useEffect(() => {
     // Sadece gerçek bir AdSense ID tanımlıysa reklam isteği at
