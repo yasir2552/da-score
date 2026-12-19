@@ -1,5 +1,5 @@
-# DA/SCORE Robots.txt
-User-agent: *
+User-agent: Mediapartners-Google
 Allow: /
 
-Sitemap: https://da-score-mu.vercel.app/sitemap.xml
+User-agent: *
+Allow: /

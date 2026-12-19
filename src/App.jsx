@@ -10,6 +10,7 @@ import { useFootballData } from './hooks/useFootballData';
 import { audioService } from './services/audio';
 import SocialFooter from './components/SocialFooter';
 import AdBanner from './components/AdBanner';
+import PortalGuide from './components/PortalGuide';
 import LegalModal from './components/LegalModal';
 import CookieBanner from './components/CookieBanner';
 
@@ -186,7 +187,9 @@ export default function App() {
         )}
       </main>
 
-      <AdBanner />
+      <PortalGuide onOpenLegal={handleOpenLegal} />
+
+      {!loading && <AdBanner />}
 
       <SocialFooter onOpenLegal={handleOpenLegal} />
 
